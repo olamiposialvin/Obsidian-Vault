@@ -14,7 +14,7 @@ Purpose: Past Question
 ## Question 1
 
 $$
-\HUGE\textbf{Data}
+\Huge\textbf{Data}
 \\[1em]
 \begin{aligned}
 A &= (x_1, y_1)
@@ -31,7 +31,7 @@ F &= (-6, -1)
 \end{aligned}
 $$
 $$
-\LARGE\text{Equations}
+\Huge\textbf{Equations}
 \\[1em]
 \begin{array}{c}
 D_x = \frac{x_1 + x_3}{2} & D_y = \frac{y_1 + y_3}{2}
