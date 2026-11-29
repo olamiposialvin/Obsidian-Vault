@@ -209,7 +209,7 @@ $s = \theta r$
 
 $v = \omega r = \pm \omega \sqrt{A^2 -y^2}$
 
-$y = A \sin \omega t \quad \text{or} \quad A \sin (\omega t + \theta)$
+$y = A \sin \omega t \quad \text{or} \quad A \sin (\omega t + \phi)$
 
 $a = \alpha r = \dfrac{v^2}{r} = \omega ^2 r = -\omega ^2 y$ 
 
