@@ -98,17 +98,6 @@ $\text{height} = \dfrac{| x_1(y_2 - y_3) + x_2(y_3 - y_1) + x_3(y_1 - y_2) |}{\s
 
 Given triangle $ABC$ and its base is $AB$, therefore its perpendicular height is from $AB$ to $C$.
 
-
-## Trigonometric Identities
-
-$\sin \theta = \cos (90^\circ - \theta)$
-$\cos \theta = \sin (90^\circ - \theta)$
-$\tan \theta = \frac{\sin \theta}{\cos \theta}$
-$\tan \theta = \cot (90^\circ - \theta)$
-$\sin ^2 \theta + \cos ^2 \theta = 1$
-$\csc ^2 \theta = 1 + \cot ^2 \theta$
-$\sec ^2 \theta = 1 + \tan ^2 \theta$
-
 ## Misc.
 
 If $|x| = a$ and $a \geq 0$, then $x = \pm a$.
@@ -166,7 +155,7 @@ $I = \frac{V}{R}$
 $P = \frac{W}{t} = IV = I^2R = \frac{V^2}{R}$
 
 
-$\begin{array}{r@{\;}c@{\;}l@{\quad}l} W & \hcline{2em} & \text{Electrical Energy} & \text{(Joules, J)} \\ Q & \hcline{2em} & \text{Electrical Charge} & \text{(Coulumbs, C)} \\ V & \hcline{2em} & \text{Potential Difference} & \text{(Volts, V)} \\ I & \hcline{2em} & \text{Electric Current} & \text{(Amperes, A)} \\ R & \hcline{2em} & \text{Electrical Resistance} & \text{(Ohms, \( \Omega \))} \\ P & \hcline{2em} & \text{Electrical Power} & \text{(Watts, W)} \\ t & \hcline{2em} & \text{Time} & \text{(Seconds, s)} \end{array}$ 
+$\begin{array}{r@{\;}c@{\;}l@{\quad}l} W & \hcline{2em} & \text{Electrical Energy} & \text{(Joules, J)} \\ Q & \hcline{2em} & \text{Electrical Charge} & \text{(Coulombs, C)} \\ V & \hcline{2em} & \text{Potential Difference} & \text{(Volts, V)} \\ I & \hcline{2em} & \text{Electric Current} & \text{(Amperes, A)} \\ R & \hcline{2em} & \text{Electrical Resistance} & \text{(Ohms, \( \Omega \))} \\ P & \hcline{2em} & \text{Electrical Power} & \text{(Watts, W)} \\ t & \hcline{2em} & \text{Time} & \text{(Seconds, s)} \end{array}$ 
 
 ### Buying and Selling Electrical Energy
 
@@ -189,6 +178,8 @@ $\tan \alpha = \frac{y}{x}$
 
 
 $\begin{array}{r@{\;}c@{\;}l@{\quad}l} R & \hcline{2em} & \text{Resultant Force / Vector} & \text{(Newtons, N)} \\ F_1 & \hcline{2em} & \text{First Force / Vector} & \text{(Newtons, N)} \\ F_2 & \hcline{2em} & \text{Second Force / Vector} & \text{(Newtons, N)} \\ \alpha & \hcline{2em} & \text{Direction of Resultant from the +ve \(x\)-axis} & \text{(Degrees, \(^\circ\))} \\ x & \hcline{2em} & \text{Purely Horizontal Vector / Component} & \text{(Newtons, N)} \\ y & \hcline{2em} & \text{Purely Vertical Vector / Component} & \text{(Newtons, N)} \end{array}$
+
+Units shown are for forces. For other vectors, use that quantity's unit.
 
 ### Resolution of Vectors into Components
 
@@ -216,7 +207,8 @@ $h = y = \frac{1}{2}gt^2$
 $H = ut + \frac{1}{2}gt^2$
 
 $\begin{array}{r@{\;}c@{\;}l@{\quad}l} R & \hcline{2em} & \text{Range} & \text{(Metres, m)} \\ h & \hcline{2em} & \text{Height} & \text{(Metres, m)} \\ H & \hcline{2em} & \text{Total Distance} & \text{(Metres, m)} \\ u & \hcline{2em} & \text{Initial Velocity} & \text{(Metres per second, m/s)} \\ g & \hcline{2em} & \text{Gravity} & \text{(Metres per square second, m/s\(^2\))} \\ t & \hcline{2em} & \text{Time} & \text{(Seconds, s)} \end{array}$
-### Vertical Launch
+
+### Angled/Vertical Launch
 
 $h = \dfrac{u^2 \sin ^2 \theta}{2g}$
 
@@ -280,6 +272,8 @@ $F \propto e$
 
 $F = Ke$
 
+This is only valid within the elastic limit.
+
 $\begin{array}{r@{\;}c@{\;}l@{\quad}l} F & \hcline{2em} & \text{Restoring Force} & \text{(Newtons, N)} \\ K & \hcline{2em} & \text{Spring Constant} & \text{(Newtons per metre, N/m)} \\ e & \hcline{2em} & \text{Extension} & \text{(Metres, m)} \end{array}$
 
 ### Simple Pendulum
@@ -298,7 +292,7 @@ $f = \dfrac{\sqrt{\frac{K}{M}}}{2 \pi}$
 
 $\begin{array}{r@{\;}c@{\;}l@{\quad}l} T & \hcline{2em} & \text{Period} & \text{(Seconds, s)} \\ f & \hcline{2em} & \text{Frequency} & \text{(Hertz, Hz)} \\ M & \hcline{2em} & \text{Mass Attached} & \text{(Kilograms, kg)} \\ K & \hcline{2em} & \text{Spring Constant} & \text{(Newtons per metre, N/m)} \end{array}$
 
-## Identities
+# Identities
 
 Given 3 angles $A$, $B$, and $C$, and 3 sides $a$, $b$, and $c$.
 
@@ -307,3 +301,12 @@ $a^2 = b^2 + c^2 - 2bc\cos A$
 $b^2 = a^2 + c^2 - 2ac\cos B$
 
 $\dfrac{a}{\sin A} = \dfrac{b}{\sin B} = \dfrac{c}{\sin C}$
+
+
+$\sin \theta = \cos (90^\circ - \theta)$
+$\cos \theta = \sin (90^\circ - \theta)$
+$\tan \theta = \frac{\sin \theta}{\cos \theta}$
+$\tan \theta = \cot (90^\circ - \theta)$
+$\sin ^2 \theta + \cos ^2 \theta = 1$
+$\csc ^2 \theta = 1 + \cot ^2 \theta$
+$\sec ^2 \theta = 1 + \tan ^2 \theta$
