@@ -155,13 +155,38 @@ $I = \frac{V}{R}$
 $P = \frac{W}{t} = IV = I^2R = \frac{V^2}{R}$
 
 
-$\begin{array}{r@{\;}c@{\;}l@{\quad}l} W & \hcline{2em} & \text{Electrical Energy} & \text{(Joules, J)} \\ Q & \hcline{2em} & \text{Electrical Charge} & \text{(Coulombs, C)} \\ V & \hcline{2em} & \text{Potential Difference} & \text{(Volts, V)} \\ I & \hcline{2em} & \text{Electric Current} & \text{(Amperes, A)} \\ R & \hcline{2em} & \text{Electrical Resistance} & \text{(Ohms, \( \Omega \))} \\ P & \hcline{2em} & \text{Electrical Power} & \text{(Watts, W)} \\ t & \hcline{2em} & \text{Time} & \text{(Seconds, s)} \end{array}$ 
+$$
+\begin{array}{r@{\; \hcline{2em} \;}l@{\quad}l}
+W & \text{Electrical Energy} & \text{(Joules, J)}
+\\
+Q & \text{Electrical Charge} & \text{(Coulombs, C)} 
+\\
+V & \text{Potential Difference} & \text{(Volts, V)} 
+\\
+I & \text{Electric Current} & \text{(Amperes, A)}
+\\
+R & \text{Electrical Resistance} & \text{(Ohms, \( \Omega \))}
+\\
+P & \text{Electrical Power} & \text{(Watts, W)}
+\\
+t & \text{Time} & \text{(Seconds, s)} \end{array}
+$$ 
 
 ### Buying and Selling Electrical Energy
 
 $1\mathrm{kWh} = 3.6\mathrm{MJ} = 3 \, 600 \, 000 \mathrm{J}$ 
 $\text{Cost} = Pct$
-$\begin{array}{r@{\;}c@{\;}l@{\quad}l} \text{Cost} & \hcline{2em} & \text{Cost} & \text{(Kobo, kobo)} \\ P & \hcline{2em} & \text{Electrical Power} & \textbf{(Kilowatts, kW)} \\ c & \hcline{2em} & \text{Unit Cost of Electrical Energy} & \text{(Kobo per Kilowatt Hour, kobo / kWh)} \\ t & \hcline{2em} & \text{Time} & \textbf{(Hours, h)} \end{array}$ 
+
+$$
+\begin{array}{r@{\; \hcline{2em} \;}l@{\quad}l}
+\text{Cost} & \text{Cost} & \text{(Kobo, kobo)}
+\\
+P & \text{Electrical Power} & \textbf{(Kilowatts, kW)}
+\\
+c & \text{Unit Cost of Electrical Energy} & \text{(Kobo per Kilowatt Hour, kobo / kWh)}
+\\
+t & \text{Time} & \textbf{(Hours, h)} \end{array}
+$$ 
 ## Vector Quantities
 
 ### Resultant of Vector Addition
@@ -170,7 +195,7 @@ $\begin{array}{r@{\;}c@{\;}l@{\quad}l} \text{Cost} & \hcline{2em} & \text{Cost} 
 	Given resultant force/vector $R$ and forces/vectors $F_1$ and $F_2$.<br><br>
 2. **Opposite Directions** — $R = | F_1 - F_2 |$
 3. **Perpendicular Directions** — $R = \sqrt{F_1^2 + F_2^2}$
-4. **Multiple Vectors** — no
+4. **Multiple Vectors** — idk bro resolve the components into x and y, use numbers 1 and 2 on the componented ones and finally do 3.
 
 
 
@@ -206,7 +231,7 @@ $R = x = ut$
 $h = y = \frac{1}{2}gt^2$
 $H = ut + \frac{1}{2}gt^2$
 
-$\begin{array}{r@{\;}c@{\;}l@{\quad}l} R & \hcline{2em} & \text{Range} & \text{(Metres, m)} \\ h & \hcline{2em} & \text{Height} & \text{(Metres, m)} \\ H & \hcline{2em} & \text{Total Distance} & \text{(Metres, m)} \\ u & \hcline{2em} & \text{Initial Velocity} & \text{(Metres per second, m/s)} \\ g & \hcline{2em} & \text{Gravity} & \text{(Metres per square second, m/s\(^2\))} \\ t & \hcline{2em} & \text{Time} & \text{(Seconds, s)} \end{array}$
+$\begin{array}{r@{\;}c@{\;}l@{\quad}l} R & \hcline{2em} & \text{Range} & \text{(Metres, m)} \\ h & \hcline{2em} & \text{Height} & \text{(Metres, m)} \\ H & \hcline{2em} & \text{Total Distance} & \text{(Metres, m)} \\ u & \hcline{2em} & \text{Initial Velocity} & \text{(Metres per second, m/s)} \\ g & \hcline{2em} & \text{Acceleration due to gravity} & \text{(Metres per square second, m/s\(^2\))} \\ t & \hcline{2em} & \text{Time} & \text{(Seconds, s)} \end{array}$
 
 ### Angled/Vertical Launch
 
@@ -230,9 +255,9 @@ $s = \theta r$
 
 $v = \omega r$
 
-$a = \alpha r$ 
+$a_t = \alpha r$ 
 
-$a = \dfrac{v^2}{r} = \omega ^2 r$
+$a_c = \dfrac{v^2}{r} = \omega ^2 r$
 
 $F_C = \dfrac{mv^2}{r} = m \omega ^2 r$
 
@@ -264,7 +289,7 @@ $a_{\mathrm{max}} = \omega ^2 A$
 
 $\mathrm{K.E_{max}} = \frac{1}{2} mv_{\mathrm{max}}^2$
 
-$\begin{array}{r@{\;}c@{\;}l@{\quad}l} y & \hcline{2em} & \text{Displacement} & \text{(Metres, m)} \\ A & \hcline{2em} & \text{Amplitude} & \text{(Metres, m)} \\ \omega & \hcline{2em} & \text{Angular Frequency} & \text{(Radians per second, rad/s)} \\ t & \hcline{2em} & \text{Time} & \text{(Seconds, s)} \\ \phi & \hcline{2em} & \text{Phase Angle} & \text{(Radians, rad)} \\ v & \hcline{2em} & \text{Velocity} & \text{(Metres per second, m/s)} \\ v_{\mathrm{max}} & \hcline{2em} & \text{Maximum Velocity} & \text{(Metres per second, m/s)} \\ a & \hcline{2em} & \text{Acceleration} & \text{(Metres per square second, m/s\(^2\))} \\ a_{\mathrm{max}} & \hcline{2em} & \text{Maximum Acceleration} & \text{(Metres per square second, m/s\(^2\))} \\ m & \hcline{2em} & \text{Mass} & \text{(Kilograms, kg)} \\ \mathrm{K.E_{max}} & \hcline{2em} & \text{Maximum Kinetic Energy} & \text{(Joules, J)} \end{array}$
+$\begin{array}{r@{\;}c@{\;}l@{\quad}l} y & \hcline{2em} & \text{Displacement} & \text{(Metres, m)} \\ A & \hcline{2em} & \text{Amplitude} & \text{(Metres, m)} \\ \omega & \hcline{2em} & \text{Angular Velocity} & \text{(Radians per second, rad/s)} \\ t & \hcline{2em} & \text{Time} & \text{(Seconds, s)} \\ \phi & \hcline{2em} & \text{Phase Angle} & \text{(Radians, rad)} \\ v & \hcline{2em} & \text{Velocity} & \text{(Metres per second, m/s)} \\ v_{\mathrm{max}} & \hcline{2em} & \text{Maximum Velocity} & \text{(Metres per second, m/s)} \\ a & \hcline{2em} & \text{Acceleration} & \text{(Metres per square second, m/s\(^2\))} \\ a_{\mathrm{max}} & \hcline{2em} & \text{Maximum Acceleration} & \text{(Metres per square second, m/s\(^2\))} \\ m & \hcline{2em} & \text{Mass} & \text{(Kilograms, kg)} \\ \mathrm{K.E_{max}} & \hcline{2em} & \text{Maximum Kinetic Energy} & \text{(Joules, J)} \end{array}$
 
 ### Hooke's Law
 
@@ -293,6 +318,7 @@ $f = \dfrac{\sqrt{\frac{K}{M}}}{2 \pi}$
 $\begin{array}{r@{\;}c@{\;}l@{\quad}l} T & \hcline{2em} & \text{Period} & \text{(Seconds, s)} \\ f & \hcline{2em} & \text{Frequency} & \text{(Hertz, Hz)} \\ M & \hcline{2em} & \text{Mass Attached} & \text{(Kilograms, kg)} \\ K & \hcline{2em} & \text{Spring Constant} & \text{(Newtons per metre, N/m)} \end{array}$
 
 # Identities
+## Sine and Cosine Rules
 
 Given 3 angles $A$, $B$, and $C$, and 3 sides $a$, $b$, and $c$.
 
@@ -302,6 +328,7 @@ $b^2 = a^2 + c^2 - 2ac\cos B$
 
 $\dfrac{a}{\sin A} = \dfrac{b}{\sin B} = \dfrac{c}{\sin C}$
 
+## Trigonometry 
 
 $\sin \theta = \cos (90^\circ - \theta)$
 $\cos \theta = \sin (90^\circ - \theta)$
