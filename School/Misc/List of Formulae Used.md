@@ -10,9 +10,13 @@ Purpose: Misc
 
 ### Sectioning a Line by a Ratio
 
-$\dfrac{m}{n} = \dfrac{x - x_1}{x_2 - x}$ [^1]
+$\dfrac{m}{n} = \dfrac{x - x_1}{x_2 - x}$
 
-$x = \dfrac{mx_2 + nx_1}{m + n}$[^2]
+$m$ and $n$ refer to the straight line $AB$ being divided by a point $P$ such that $AP : PB = m : n$. $m$ **does not** refer to the gradient of the line in this case.
+
+$x = \dfrac{mx_2 + nx_1}{m + n}$
+
+External division of a straight line uses the ratio $m : {-n}$.
 
 $\dfrac{m}{n} = \dfrac{y - y_1}{y_2 - y}$ 
 
@@ -24,15 +28,21 @@ $m = \dfrac{\Delta y}{\Delta x} = \dfrac{y_2 - y_1}{x_2 - x_1}$
 
 ### Angle of a Slope
 
-$m = \tan \theta$[^3]
+$m = \tan \theta$
+
+Given a straight line $y = mx + c$, $\theta$ is the angle the straight line makes with the positive x-axis.
 
 ### Angle between Two Lines
 
-$\alpha_2 = \alpha + \alpha_1 \qquad \text{Exterior Angle Theorem}$[^4]
+$\alpha_2 = \alpha + \alpha_1 \qquad \text{Exterior Angle Theorem}$
+
+Given two lines, $\alpha$ is the angle between the two lines, $\alpha_1$ is the angle between the first line and the positive x-axis, and $\alpha_2$ is the angle between the second line and the positive x-axis.
 
 $\tan(A - B) = \dfrac{\tan A - \tan B}{1 + \tan A \, \tan B}$ 
 
-$\tan \alpha = \dfrac{\tan \alpha_2 - \tan \alpha_1}{1 + \tan \alpha_2 \, \tan \alpha_1} = \dfrac{m_2 - m_1}{1 + m_2 \, m_1}$[^5] 
+$\tan \alpha = \dfrac{\tan \alpha_2 - \tan \alpha_1}{1 + \tan \alpha_2 \, \tan \alpha_1} = \dfrac{m_2 - m_1}{1 + m_2 \, m_1}$
+
+$\frac{m_2 - m_1}{1 + m_2 \, m_1}$ gives the tangent of the directed angle from the first line to the second line, which can be  negative. To get the acute angle $\alpha$, take the absolute value of the fraction. If the lines are perpendicular, then $\alpha = 90^\circ$ and the formula is undefined.
 
 ### Parallelism and Perpendicularity
 
@@ -44,8 +54,8 @@ For two lines to be perpendicular, the product of their gradients must be equal 
 
 1. **Slope / Gradient Intercept** — $y = mx + c$
 2. **One Point Form** — $m(x - x_1) = y - y_1$
-3. **Two Point Form** — $\frac{y_2 - y_1}{x_2 - x_1} = \frac{y_2 - y}{x_2 - x} = \frac{y - y_1}{x - x_1}$[^6]
-4. **Perpendicular Distance** — $Q = y \sin \alpha + x \cos \alpha$[^7]
+3. **Two Point Form** — $\frac{y_2 - y_1}{x_2 - x_1} = \frac{y_2 - y}{x_2 - x} = \frac{y - y_1}{x - x_1}$. **++Note:++** The equality breaks apart with vertical lines because gradients do not exist on vertical lines. Three points with $x_1 = x_2 = x_3$ are collinear but the gradient test breaks due to division by 0.
+4. **Perpendicular Distance** — $Q = y \sin \alpha + x \cos \alpha$. **++Note:++** $Q$ is the perpendicular distance from the origin to the line. $\alpha$ is the angle between the perpendicular from the origin and the positive x-axis.
 5. **General Form** — $ax + by + c = 0$
 
 ## Coordinate Geometry — Points
@@ -63,9 +73,11 @@ With Coordinates: $\frac{1}{2} | x_1(y_2 - y_3) + x_2(y_3 - y_1) + x_3(y_1 - y_2
 
 With the Determinant: $\dfrac{1}{2} \left| \begin{vmatrix} x_1 & y_1 & 1 \\ x_2 & y_2 & 1 \\ x_3 & y_3 & 1\end{vmatrix} \right|$
 
-With the Determinant 2: $\dfrac{1}{2} \left| x_1 \begin{vmatrix} y_2 & 1 \\ y_3 & 1 \end{vmatrix} - y_1 \begin{vmatrix} x_2 & 1 \\ x_3 & 1 \end{vmatrix} + \begin{vmatrix} x_2 & y_2 \\ x_3 & y_3 \end{vmatrix} \right|$[^8]
+With the Determinant 2: $\dfrac{1}{2} \left| x_1 \begin{vmatrix} y_2 & 1 \\ y_3 & 1 \end{vmatrix} - y_1 \begin{vmatrix} x_2 & 1 \\ x_3 & 1 \end{vmatrix} + \begin{vmatrix} x_2 & y_2 \\ x_3 & y_3 \end{vmatrix} \right|$. **++Note:++** This is the first determinant formula expanded.
 
-With the Determinant 3: $\dfrac{1}{2} | w_2 z_3 - z_2 w_3 |$[^9]
+
+
+With the Determinant 3: $\dfrac{1}{2} | w_2 z_3 - z_2 w_3 |$. **++Note:++** $w_2 = x_2 - x_1$, $z_2 = y_2 - y_1$, $w_3 = x_3 - x_1$, and $z_3 = y_3 - y_1$. i.e. $w_n$ is $x_n$ after $x_1$ is shifted  to the origin, and $z_n$ is $y_n$ after $y_1$ is shifted to the origin.
 
 ### Collinearity
 
@@ -241,6 +253,9 @@ $T = 2 \pi \sqrt{\dfrac{M}{K}}$
 
 $f = \dfrac{\sqrt{\frac{K}{M}}}{2 \pi}$
 
+$F \propto e$
+$F = Ke$
+
 ## Identities
 
 $c^2 = a^2 + b^2 - 2ab\cos C$ [^16]
@@ -250,24 +265,6 @@ $b^2 = a^2 + c^2 - 2ac\cos B$
 $\dfrac{a}{\sin A} = \dfrac{b}{\sin B} = \dfrac{c}{\sin C}$
 
 # Footnotes
-
-[^1]: $m$ and $n$ refer to the straight line $AB$ being divided by a point $P$ such that $AP : PB = m : n$. $m$ **does not** refer to the gradient of the line in this case.
-
-[^2]: External division of a straight line uses the ratio $m : {-n}$.
-
-[^3]: Given a straight line $y = mx + c$, $\theta$ is the angle the straight line makes with the positive x-axis.
-
-[^4]: Given two lines, $\alpha$ is the angle between the two lines, $\alpha_1$ is the angle between the first line and the positive x-axis, and $\alpha_2$ is the angle between the second line and the positive x-axis.
-
-[^5]: $\frac{m_2 - m_1}{1 + m_2 \, m_1}$ gives the tangent of the directed angle from the first line to the second line, which can be  negative. To get the acute angle $\alpha$, take the absolute value of the fraction. If the lines are perpendicular, then $\alpha = 90^\circ$ and the formula is undefined.
-
-[^6]: The equality breaks apart with vertical lines because gradients do not exist on vertical lines. Three points with $x_1 = x_2 = x_3$ are collinear but the gradient test breaks due to division by 0.
-
-[^7]: $Q$ is the perpendicular distance from the origin to the line. $\alpha$ is the angle between the perpendicular from the origin and the positive x-axis.
-
-[^8]: The second determinant formula is the first determinant formula expanded.
-
-[^9]: $w_2 = x_2 - x_1$, $z_2 = y_2 - y_1$, $w_3 = x_3 - x_1$, and $z_3 = y_3 - y_1$. i.e. $w_n$ is $x_n$ after $x_1$ is shifted  to the origin, and $z_n$ is $y_n$ after $y_1$ is shifted to the origin.
 
 [^10]: Given triangle $ABC$ and its base is $AB$, therefore its perpendicular height is from $AB$ to $C$.
 
