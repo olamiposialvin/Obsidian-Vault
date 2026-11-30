@@ -101,10 +101,10 @@ Given triangle $ABC$ and its base is $AB$, therefore its perpendicular height is
 
 ## Trigonometric Identities
 
-$\sin \theta = \cos (90 - \theta)$
-$\cos \theta = \sin (90 - \theta)$
+$\sin \theta = \cos (90^\circ - \theta)$
+$\cos \theta = \sin (90^\circ - \theta)$
 $\tan \theta = \frac{\sin \theta}{\cos \theta}$
-$\tan \theta = \cot (90 - \theta)$
+$\tan \theta = \cot (90^\circ - \theta)$
 $\sin ^2 \theta + \cos ^2 \theta = 1$
 $\csc ^2 \theta = 1 + \cot ^2 \theta$
 $\sec ^2 \theta = 1 + \tan ^2 \theta$
@@ -162,36 +162,41 @@ $\dfrac{a}{b} - \dfrac{c}{d} = \dfrac{ad - bc}{bd}$
 $W = QV = IVt = Pt = I^2 Rt = \frac{V^2 t}{R}$
 $Q = It$
 $V = IR$
-$I = V \div R$
+$I = \frac{V}{R}$
 $P = \frac{W}{t} = IV = I^2R = \frac{V^2}{R}$
 
 
-$\begin{array}{r@{\;}c@{\;}l@{\quad}l} W & \hcline{2em} & \text{Electrical Energy} & \text{(Joules, J)} \\ Q & \hcline{2em} & \text{Electrical Charge} & \text{(Columbs, C)} \\ V & \hcline{2em} & \text{Potential Difference} & \text{(Volts, V)} \\ I & \hcline{2em} & \text{Electric Current} & \text{(Amperes, A)} \\ R & \hcline{2em} & \text{Electrical Resistance} & \text{(Ohms, \( \Omega \))} \\ P & \hcline{2em} & \text{Electrical Power} & \text{(Watt, W)} \\ t & \hcline{2em} & \text{Time} & \text{(Seconds, s)} \end{array}$ 
+$\begin{array}{r@{\;}c@{\;}l@{\quad}l} W & \hcline{2em} & \text{Electrical Energy} & \text{(Joules, J)} \\ Q & \hcline{2em} & \text{Electrical Charge} & \text{(Coulumbs, C)} \\ V & \hcline{2em} & \text{Potential Difference} & \text{(Volts, V)} \\ I & \hcline{2em} & \text{Electric Current} & \text{(Amperes, A)} \\ R & \hcline{2em} & \text{Electrical Resistance} & \text{(Ohms, \( \Omega \))} \\ P & \hcline{2em} & \text{Electrical Power} & \text{(Watts, W)} \\ t & \hcline{2em} & \text{Time} & \text{(Seconds, s)} \end{array}$ 
 
 ### Buying and Selling Electrical Energy
 
-$1kWh = 3.6MJ = 3 \, 600 \, 000 J$ 
+$1\mathrm{kWh} = 3.6\mathrm{MJ} = 3 \, 600 \, 000 \mathrm{J}$ 
 $\text{Cost} = Pct$
-$\begin{array}{r@{\;}c@{\;}l@{\quad}l} P & \hcline{2em} & \text{Electrical Power} & \textbf{(Kilowatts, kW)} \\ c & \hcline{2em} & \text{Unit Cost of Electrical Energy} & \text{(Kobo per Kilowatt Hour, kobo / kWh)} \\ t & \hcline{2em} & \text{Time} & \text{(Hours, h)} \end{array}$ 
+$\begin{array}{r@{\;}c@{\;}l@{\quad}l} \text{Cost} & \hcline{2em} & \text{Cost} & \text{(Kobo, kobo)} \\ P & \hcline{2em} & \text{Electrical Power} & \textbf{(Kilowatts, kW)} \\ c & \hcline{2em} & \text{Unit Cost of Electrical Energy} & \text{(Kobo per Kilowatt Hour, kobo / kWh)} \\ t & \hcline{2em} & \text{Time} & \textbf{(Hours, h)} \end{array}$ 
 ## Vector Quantities
 
 ### Resultant of Vector Addition
 
-1. **Same Direction** — $R = F_1 + F_2$ **++Note:++** Given resultant force/vector $R$ and forces/vectors $F_1$ and $F_2$.
+1. **Same Direction** — $R = F_1 + F_2$<br>
+	Given resultant force/vector $R$ and forces/vectors $F_1$ and $F_2$.<br><br>
 2. **Opposite Directions** — $R = | F_1 - F_2 |$
 3. **Perpendicular Directions** — $R = \sqrt{F_1^2 + F_2^2}$
-4. **Multiple Vectors** — It's a clusterfuck and I'm not bothered to note it down.
+4. **Multiple Vectors** — no
+
+
 
 $\tan \alpha = \frac{y}{x}$
 
-$\alpha$ refers to the direction of the resultant along the horizontal (x-axis). $x$ refers to the vector that is purely horizontal. $y$ refers to the vector that is purely vertical.
+
+$\begin{array}{r@{\;}c@{\;}l@{\quad}l} R & \hcline{2em} & \text{Resultant Force / Vector} & \text{(Newtons, N)} \\ F_1 & \hcline{2em} & \text{First Force / Vector} & \text{(Newtons, N)} \\ F_2 & \hcline{2em} & \text{Second Force / Vector} & \text{(Newtons, N)} \\ \alpha & \hcline{2em} & \text{Direction of Resultant from the +ve \(x\)-axis} & \text{(Degrees, \(^\circ\))} \\ x & \hcline{2em} & \text{Purely Horizontal Vector / Component} & \text{(Newtons, N)} \\ y & \hcline{2em} & \text{Purely Vertical Vector / Component} & \text{(Newtons, N)} \end{array}$
 
 ### Resolution of Vectors into Components
 
 $x = F\cos \theta$
 $y = F\sin \theta$
 
-$F$ is the vector, and $\theta$ is the angle the vector makes with the x-axis.
+$\begin{array}{r@{\;}c@{\;}l@{\quad}l} F & \hcline{2em} & \text{Force / Vector} & \text{(Newtons, N)} \\ \theta & \hcline{2em} & \text{Angle made with the \(x\)-axis} & \text{(Degrees, \(^\circ\))} \\ x & \hcline{2em} & \text{Horizontal Component} & \text{(Newtons, N)} \\ y & \hcline{2em} & \text{Vertical Component} & \text{(Newtons, N)} \end{array}$
+
 
 ## Motion
 
@@ -200,7 +205,7 @@ $s = ut + \frac{1}{2} at^2$
 $v^2 = u^2 + 2as$
 $s = \frac{1}{2} t(u + v)$
 
-$\begin{array}{r@{\;}c@{\;}l@{\quad}l} v & \hcline{2em} & \text{Final Velocity} & \text{(Metres per second, m/s)} \\ u & \hcline{2em} & \text{Initial Velocity} & \text{(Metres per second, m/s)} \\ a & \hcline{2em} & \text{Acceleration} & \text{(Metres per square second, m/s\(^2\))} \\ t & \hcline{2em} & \text{Time} & \text{(Seconds, s)} \\ s & \hcline{2em} & \text{Distance} & \text{(Metres, m)} \end{array}$
+$\begin{array}{r@{\;}c@{\;}l@{\quad}l} v & \hcline{2em} & \text{Final Velocity} & \text{(Metres per second, m/s)} \\ u & \hcline{2em} & \text{Initial Velocity} & \text{(Metres per second, m/s)} \\ a & \hcline{2em} & \text{Acceleration} & \text{(Metres per square second, m/s\(^2\))} \\ t & \hcline{2em} & \text{Time} & \text{(Seconds, s)} \\ s & \hcline{2em} & \text{Displacement} & \text{(Metres, m)} \end{array}$
 
 ## Projectile in Motion
 
@@ -219,41 +224,63 @@ $t = \dfrac{u \sin \theta}{g}$
 
 $T = \dfrac{2u \sin \theta}{g}$
 
-$R = \dfrac{u \sin (2 \theta)}{g}$
+$R = \dfrac{u^2 \sin (2 \theta)}{g}$
 
-$R_M = \dfrac{u}{g}$
+$R_M = \dfrac{u^2}{g}$
 
-$\begin{array}{r@{\;}c@{\;}l@{\quad}l} h & \hcline{2em} & \text{Maximum Height Attained} & \text{(Metres, m)} \\ t & \hcline{2em} & \text{Time Taken to reach Max Height} & \text{(Seconds, s)} \\ T & \hcline{2em} & \text{Time in Flight} & \text{(Seconds, t)} \\ R & \hcline{2em} & \text{Horizontal Range} & \text{(Metres, m)} \\ R_M & \hcline{2em} & \text{Maximum Range} & \text{(Metres, m)} \\ u & \hcline{2em} & \text{Initial Velocity} & \text{(Metres per second, m/s)} \\ \theta & \hcline{2em} & \text{Angle made with the +ve \(x\)-axis} & \text{(Degrees, \(^\circ\))} \\ g & \hcline{2em} & \text{Gravity} & \text{(Metres per square second, m/s\(^2\))} \end{array}$
+$\begin{array}{r@{\;}c@{\;}l@{\quad}l} h & \hcline{2em} & \text{Maximum Height Attained} & \text{(Metres, m)} \\ t & \hcline{2em} & \text{Time Taken to reach Max Height} & \text{(Seconds, s)} \\ T & \hcline{2em} & \text{Time in Flight} & \text{(Seconds, s)} \\ R & \hcline{2em} & \text{Horizontal Range} & \text{(Metres, m)} \\ R_M & \hcline{2em} & \text{Maximum Range} & \text{(Metres, m)} \\ u & \hcline{2em} & \text{Initial Velocity} & \text{(Metres per second, m/s)} \\ \theta & \hcline{2em} & \text{Angle made with the +ve \(x\)-axis} & \text{(Degrees, \(^\circ\))} \\ g & \hcline{2em} & \text{Gravity} & \text{(Metres per square second, m/s\(^2\))} \end{array}$
 
 ## Circular Motion / S.H.M.
+
+### Circular Motion
+
+$s = \theta r$
+
+$v = \omega r$
+
+$a = \alpha r$ 
+
+$a = \dfrac{v^2}{r} = \omega ^2 r$
 
 $F_C = \dfrac{mv^2}{r} = m \omega ^2 r$
 
 $F_F = -\dfrac{mv^2}{r}$
 
-$s = \theta r$
+$\begin{array}{r@{\;}c@{\;}l@{\quad}l} s & \hcline{2em} & \text{Arc Length} & \text{(Metres, m)} \\ \theta & \hcline{2em} & \text{Angle Swept} & \text{(Radians, rad)} \\ r & \hcline{2em} & \text{Radius} & \text{(Metres, m)} \\ v & \hcline{2em} & \text{Linear Velocity} & \text{(Metres per second, m/s)} \\ \omega & \hcline{2em} & \text{Angular Velocity} & \text{(Radians per second, rad/s)} \\ \alpha & \hcline{2em} & \text{Angular Acceleration} & \text{(Radians per square second, rad/s\(^2\))} \\ a & \hcline{2em} & \text{Linear Acceleration} & \text{(Metres per square second, m/s\(^2\))} \\ m & \hcline{2em} & \text{Mass} & \text{(Kilograms, kg)} \\ F_C & \hcline{2em} & \text{Centripetal Force} & \text{(Newtons, N)} \\ F_F & \hcline{2em} & \text{Centrifugal Force} & \text{(Newtons, N)} \end{array}$
 
-$v = \omega r = \pm \omega \sqrt{A^2 -y^2}$
-
-$y = A \sin \omega t \quad \text{or} \quad A \sin (\omega t + \phi)$
-
-$a = \alpha r = \dfrac{v^2}{r} = \omega ^2 r = -\omega ^2 y$ 
-
-$a_{\mathrm{max}} = \omega ^2 A$
+### Period and Frequency
 
 $\omega = 2 \pi f$
 
 $f = \dfrac{\omega}{2 \pi} = \dfrac{1}{T}$
 
-$T = \dfrac{2 \pi}{\omega} = \dfrac{1}{f}$ 
+$T = \dfrac{2 \pi}{\omega} = \dfrac{1}{f}$
 
-$\mathrm{K.E_{max}} = \frac{1}{2} mv_{\mathrm{max}}^2$ 
+$\begin{array}{r@{\;}c@{\;}l@{\quad}l} \omega & \hcline{2em} & \text{Angular Velocity} & \text{(Radians per second, rad/s)} \\ f & \hcline{2em} & \text{Frequency} & \text{(Hertz, Hz)} \\ T & \hcline{2em} & \text{Period} & \text{(Seconds, s)} \end{array}$
 
-$v_{\mathrm{max}} = \omega A$ 
+### Simple Harmonic Motion
+
+$y = A \sin \omega t \quad \text{or} \quad A \sin (\omega t + \phi)$
+
+$v = \pm \omega \sqrt{A^2 - y^2}$
+
+$a = -\omega ^2 y$
+
+$v_{\mathrm{max}} = \omega A$
+
+$a_{\mathrm{max}} = \omega ^2 A$
+
+$\mathrm{K.E_{max}} = \frac{1}{2} mv_{\mathrm{max}}^2$
+
+$\begin{array}{r@{\;}c@{\;}l@{\quad}l} y & \hcline{2em} & \text{Displacement} & \text{(Metres, m)} \\ A & \hcline{2em} & \text{Amplitude} & \text{(Metres, m)} \\ \omega & \hcline{2em} & \text{Angular Frequency} & \text{(Radians per second, rad/s)} \\ t & \hcline{2em} & \text{Time} & \text{(Seconds, s)} \\ \phi & \hcline{2em} & \text{Phase Angle} & \text{(Radians, rad)} \\ v & \hcline{2em} & \text{Velocity} & \text{(Metres per second, m/s)} \\ v_{\mathrm{max}} & \hcline{2em} & \text{Maximum Velocity} & \text{(Metres per second, m/s)} \\ a & \hcline{2em} & \text{Acceleration} & \text{(Metres per square second, m/s\(^2\))} \\ a_{\mathrm{max}} & \hcline{2em} & \text{Maximum Acceleration} & \text{(Metres per square second, m/s\(^2\))} \\ m & \hcline{2em} & \text{Mass} & \text{(Kilograms, kg)} \\ \mathrm{K.E_{max}} & \hcline{2em} & \text{Maximum Kinetic Energy} & \text{(Joules, J)} \end{array}$
+
+### Hooke's Law
 
 $F \propto e$
 
 $F = Ke$
+
+$\begin{array}{r@{\;}c@{\;}l@{\quad}l} F & \hcline{2em} & \text{Restoring Force} & \text{(Newtons, N)} \\ K & \hcline{2em} & \text{Spring Constant} & \text{(Newtons per metre, N/m)} \\ e & \hcline{2em} & \text{Extension} & \text{(Metres, m)} \end{array}$
 
 ### Simple Pendulum
 
@@ -261,14 +288,15 @@ $T = 2 \pi \sqrt{\dfrac{l}{g}}$
 
 $f = \dfrac{\sqrt{\frac{g}{l}}}{2 \pi}$
 
+$\begin{array}{r@{\;}c@{\;}l@{\quad}l} T & \hcline{2em} & \text{Period} & \text{(Seconds, s)} \\ f & \hcline{2em} & \text{Frequency} & \text{(Hertz, Hz)} \\ l & \hcline{2em} & \text{Length of String} & \text{(Metres, m)} \\ g & \hcline{2em} & \text{Gravity} & \text{(Metres per square second, m/s\(^2\))} \end{array}$
+
 ### Spiral Spring
 
 $T = 2 \pi \sqrt{\dfrac{M}{K}}$
 
 $f = \dfrac{\sqrt{\frac{K}{M}}}{2 \pi}$
 
-$F \propto e$
-$F = Ke$
+$\begin{array}{r@{\;}c@{\;}l@{\quad}l} T & \hcline{2em} & \text{Period} & \text{(Seconds, s)} \\ f & \hcline{2em} & \text{Frequency} & \text{(Hertz, Hz)} \\ M & \hcline{2em} & \text{Mass Attached} & \text{(Kilograms, kg)} \\ K & \hcline{2em} & \text{Spring Constant} & \text{(Newtons per metre, N/m)} \end{array}$
 
 ## Identities
 
