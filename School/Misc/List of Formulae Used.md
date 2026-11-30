@@ -16,12 +16,12 @@ $m$ and $n$ refer to the straight line $AB$ being divided by a point $P$ such th
 
 $x = \dfrac{mx_2 + nx_1}{m + n}$
 
-External division of a straight line uses the ratio $m : {-n}$.
 
 $\dfrac{m}{n} = \dfrac{y - y_1}{y_2 - y}$ 
 
 $y = \dfrac{my_2 + ny_1}{m + n}$
 
+External division of a straight line uses the ratio $m : {-n}$.
 ### Gradient of a Line Segment
 
 $m = \dfrac{\Delta y}{\Delta x} = \dfrac{y_2 - y_1}{x_2 - x_1}$
@@ -54,8 +54,10 @@ For two lines to be perpendicular, the product of their gradients must be equal 
 
 1. **Slope / Gradient Intercept** — $y = mx + c$
 2. **One Point Form** — $m(x - x_1) = y - y_1$
-3. **Two Point Form** — $\frac{y_2 - y_1}{x_2 - x_1} = \frac{y_2 - y}{x_2 - x} = \frac{y - y_1}{x - x_1}$. **++Note:++** The equality breaks apart with vertical lines because gradients do not exist on vertical lines. Three points with $x_1 = x_2 = x_3$ are collinear but the gradient test breaks due to division by 0.
-4. **Perpendicular Distance** — $Q = y \sin \alpha + x \cos \alpha$. **++Note:++** $Q$ is the perpendicular distance from the origin to the line. $\alpha$ is the angle between the perpendicular from the origin and the positive x-axis.
+3. **Two Point Form** — $\frac{y_2 - y_1}{x_2 - x_1} = \frac{y_2 - y}{x_2 - x} = \frac{y - y_1}{x - x_1}$<br>
+	**++Note:++** The equality breaks apart with vertical lines because gradients do not exist on vertical lines. Three points with $x_1 = x_2 = x_3$ are collinear but the gradient test breaks due to division by 0.<br><br>
+4. **Perpendicular Distance** — $Q = y \sin \alpha + x \cos \alpha$<br>
+	**++Note:++** $Q$ is the perpendicular distance from the origin to the line. $\alpha$ is the angle between the perpendicular from the origin and the positive x-axis.<br><br>
 5. **General Form** — $ax + by + c = 0$
 
 ## Coordinate Geometry — Points
@@ -71,13 +73,15 @@ $|AB| = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$
 
 With Coordinates: $\frac{1}{2} | x_1(y_2 - y_3) + x_2(y_3 - y_1) + x_3(y_1 - y_2) |$ 
 
-With the Determinant: $\dfrac{1}{2} \left| \begin{vmatrix} x_1 & y_1 & 1 \\ x_2 & y_2 & 1 \\ x_3 & y_3 & 1\end{vmatrix} \right|$
+With the Determinant:
 
-With the Determinant 2: $\dfrac{1}{2} \left| x_1 \begin{vmatrix} y_2 & 1 \\ y_3 & 1 \end{vmatrix} - y_1 \begin{vmatrix} x_2 & 1 \\ x_3 & 1 \end{vmatrix} + \begin{vmatrix} x_2 & y_2 \\ x_3 & y_3 \end{vmatrix} \right|$. **++Note:++** This is the first determinant formula expanded.
+1. $\dfrac{1}{2} \left| \begin{vmatrix} x_1 & y_1 & 1 \\ x_2 & y_2 & 1 \\ x_3 & y_3 & 1\end{vmatrix} \right|$<br><br>
 
 
-
-With the Determinant 3: $\dfrac{1}{2} | w_2 z_3 - z_2 w_3 |$. **++Note:++** $w_2 = x_2 - x_1$, $z_2 = y_2 - y_1$, $w_3 = x_3 - x_1$, and $z_3 = y_3 - y_1$. i.e. $w_n$ is $x_n$ after $x_1$ is shifted  to the origin, and $z_n$ is $y_n$ after $y_1$ is shifted to the origin.
+2. $\dfrac{1}{2} \left| x_1 \begin{vmatrix} y_2 & 1 \\ y_3 & 1 \end{vmatrix} - y_1 \begin{vmatrix} x_2 & 1 \\ x_3 & 1 \end{vmatrix} + \begin{vmatrix} x_2 & y_2 \\ x_3 & y_3 \end{vmatrix} \right|$<br>
+	**++Note:++** This is the first determinant formula expanded.<br><br>
+3. $\dfrac{1}{2} | w_2 z_3 - z_2 w_3 |$<br>
+	**++Note:++** $w_2 = x_2 - x_1$, $z_2 = y_2 - y_1$, $w_3 = x_3 - x_1$, and $z_3 = y_3 - y_1$. i.e. $w_n$ is $x_n$ after $x_1$ is shifted  to the origin, and $z_n$ is $y_n$ after $y_1$ is shifted to the origin.
 
 ### Collinearity
 
@@ -90,7 +94,9 @@ Three points are collinear if:
 
 ### Height of a Triangle
 
-$\text{height} = \dfrac{| x_1(y_2 - y_3) + x_2(y_3 - y_1) + x_3(y_1 - y_2) |}{\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}}$[^10]
+$\text{height} = \dfrac{| x_1(y_2 - y_3) + x_2(y_3 - y_1) + x_3(y_1 - y_2) |}{\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}}$
+
+Given triangle $ABC$ and its base is $AB$, therefore its perpendicular height is from $AB$ to $C$.
 
 
 ## Trigonometric Identities
@@ -115,9 +121,11 @@ If $|x| = a$ and $a \geq 0$, then $x = \pm a$.
 
 $\text{Absolute Error} = | \text{Actual Value} - \text{Measured Value} |$
 
-$\text{Relative Error} = \dfrac{\text{Absolute Error}}{\text{Actual Value}}$ [^11]
+$\text{Relative Error} = \dfrac{\text{Absolute Error}}{\text{Actual Value}}$
 
 $\text{Relative Error}= \dfrac{| \text{Actual Value} - \text{Measured Value} |}{\text{Actual Value}}$
+
+Relative Error is undefined when Actual Value is equal to 0.
 
 $\text{Percentage Error} = \text{Relative Error} \times 100\%$
 
@@ -127,7 +135,9 @@ $\text{Percentage Error} = \dfrac{| \text{Actual Value} - \text{Measured Value} 
 
 ### Limits of Accuracy
 
-$\text{Limit of Accuracy / Maximum Error} = \pm \dfrac{\text{Unit}}{2}$[^12]
+$\text{Limit of Accuracy / Maximum Error} = \pm \dfrac{\text{Unit}}{2}$
+
+Unit refers to the smallest place value the measurement is rounded to. e.g. When rounding to 1 decimal place a "unit" is 0.1, and thus the limit of accuracy is $\frac{0.1}{2} = 0.05$.
 
 $\text{Lower Bound} = \text{Actual Value} - \text{Limit of Accuracy}$
 
@@ -167,17 +177,21 @@ $\begin{array}{r@{\;}c@{\;}l@{\quad}l} P & \hcline{2em} & \text{Electrical Power
 
 ### Resultant of Vector Addition
 
-1. **Same Direction** — $R = F_1 + F_2$[^13]
+1. **Same Direction** — $R = F_1 + F_2$ **++Note:++** Given resultant force/vector $R$ and forces/vectors $F_1$ and $F_2$.
 2. **Opposite Directions** — $R = | F_1 - F_2 |$
 3. **Perpendicular Directions** — $R = \sqrt{F_1^2 + F_2^2}$
 4. **Multiple Vectors** — It's a clusterfuck and I'm not bothered to note it down.
 
-$\tan \alpha = \frac{y}{x}$[^14]
+$\tan \alpha = \frac{y}{x}$
+
+$\alpha$ refers to the direction of the resultant along the horizontal (x-axis). $x$ refers to the vector that is purely horizontal. $y$ refers to the vector that is purely vertical.
 
 ### Resolution of Vectors into Components
 
-$x = F\cos \theta$[^15]
+$x = F\cos \theta$
 $y = F\sin \theta$
+
+$F$ is the vector, and $\theta$ is the angle the vector makes with the x-axis.
 
 ## Motion
 
@@ -258,26 +272,10 @@ $F = Ke$
 
 ## Identities
 
-$c^2 = a^2 + b^2 - 2ab\cos C$ [^16]
+Given 3 angles $A$, $B$, and $C$, and 3 sides $a$, $b$, and $c$.
+
+$c^2 = a^2 + b^2 - 2ab\cos C$
 $a^2 = b^2 + c^2 - 2bc\cos A$
 $b^2 = a^2 + c^2 - 2ac\cos B$
 
 $\dfrac{a}{\sin A} = \dfrac{b}{\sin B} = \dfrac{c}{\sin C}$
-
-# Footnotes
-
-[^10]: Given triangle $ABC$ and its base is $AB$, therefore its perpendicular height is from $AB$ to $C$.
-
-[^11]: Relative Error is undefined when Actual Value is equal to 0.
-
-[^12]: Unit refers to the smallest place value the measurement is rounded to. e.g. A "unit" is 0.1 when rounding to 1 decimal place.
-
-[^13]: Given resultant force/vector $R$ and forces/vectors $F_1$ and $F_2$.
-
-[^14]: $\alpha$ refers to the direction of the resultant along the horizontal (x-axis). $x$ refers to the vector that is purely horizontal. $y$ refers to the vector that is purely vertical.
-
-[^15]: $F$ is the vector, and $\theta$ is the angle the vector makes with the x-axis.
-
-[^16]: Given 3 angles $A$, $B$, and $C$, and 3 sides $a$, $b$, and $c$.
-
-
