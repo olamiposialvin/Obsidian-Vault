@@ -76,8 +76,8 @@ $$
 no graph for u bozo
 
 $$
-\text{Using}
-\\
+\textbf{Subquestion $\mathbf{\left< 2 \right>}$}
+\\[1em]
 \begin{array}{cc}
 x_1 = 20 & x_2 = 40
 \\
@@ -87,6 +87,16 @@ y_1 = 1.819 & y_2 = 0.756
 \log (n) = \frac{0.765 - 1.819}{40 - 20}
 \\[0.5em]
 \log (n) = \frac{-1.054}{20}
+\\[0.5em]
+\log (n) = -0.0527
+\\[0.5em]
+n = 10^{-0.0527}
 \\
-\log (n) = \frac{-1.054}{20}
+n = 0.886
+\\[1em]
+\boxed{n \approx 0.9}
+$$
+
+$$
+\textbf{Subquestion $\mathbf{\left< 1 \right>}$}
 $$
