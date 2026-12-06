@@ -41,22 +41,22 @@ P = mn^h
 \\
 \log P = \log m + h\log n
 \\
-\log P = h\log n + \log m
+\log P = \log (n) \times h + \log m
 \\[1em]
 \text{Compare with the equation $y = mx + c$}
 \\[0.5em]
-\begin{array}{*{6}{c}}
-y & = & m & x & + & c
+\begin{array}{*{7}{c}}
+y & = & m & \times & x & + & c
 \\
-\Bigg\updownarrow & & \Bigg\updownarrow & \Bigg\updownarrow & & \Bigg\updownarrow
+\Bigg\updownarrow & & \Bigg\updownarrow & & \Bigg\updownarrow & & \Bigg\updownarrow
 \\
-\log P & = & h & \log n & + & \log m
+\log P & = & \log (n) & \times & h & + & \log m
 \end{array}
 \\[1em]
 \begin{aligned}
 \text{$y$ intercept} &= \log m
 \\
-\text{Gradient} &= h
+\text{Gradient} &= \log (n)
 \\
 \text{Plot} &= \log P \ \text{against} \ h
 \end{aligned}
@@ -73,4 +73,20 @@ h & 10 & 20 & 30 & 40
 $$
 
 
-im too lazy again to make a graph so im not doing it graphically, instead im using slope formula again
+no graph for u bozo
+
+$$
+\text{Using}
+\\
+\begin{array}{cc}
+x_1 = 20 & x_2 = 40
+\\
+y_1 = 1.819 & y_2 = 0.756
+\end{array}
+\\[2em]
+\log (n) = \frac{0.765 - 1.819}{40 - 20}
+\\[0.5em]
+\log (n) = \frac{-1.054}{20}
+\\
+\log (n) = \frac{-1.054}{20}
+$$
