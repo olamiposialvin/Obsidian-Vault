@@ -282,3 +282,112 @@ Since $\sin$ is positive in the 1st and 2nd quadrants there is another value whi
 \\[1em]
 \boxed{\theta = 147.927^\circ}
 $$
+
+# Question 5
+
+Find all values of $x$ in the range $0^\circ \leq x \leq 360^\circ$ for which $8 \sin ^2 x + 2 \sin x - 1 = 0$.
+
+## Solution
+
+$$
+\text{Substitute $y$ for $\sin x$}
+\\[1em]
+8y^2 + 2y - 1 = 0
+\\[1em]
+\text{Im not writing down the quadratic formula shi 💔}
+\\[1em]
+\boxed{y = -\frac{1}{2}} \quad \text{or} \quad \boxed{y = \frac{1}{4}}
+$$
+$$
+y = \sin x
+\\[1em]
+\begin{array}{c@{\quad \text{or} \quad}c}
+-0.5 = \sin x & 0.25 = \sin x
+\\
+x = \sin ^{-1} (-0.5) & x = \sin ^{-1} (0.25)
+\\
+x = -30^\circ & \boxed{x = 14.478^\circ}
+\end{array}
+$$
+$$
+\text{
+For $-30^\circ$, since $\sin$ is negative in the 3rd and 4th quadrants:
+\\
+To make the angle positive, add 360$^\circ$ to it.
+}
+\\[1em]
+x = 360 + (-30)
+\\[0.5em]
+\boxed{x = 330^\circ} \rlap{\quad \text{(4th quadrant)}}
+\\[1em]
+\text{
+Convert the 4th quadrant value into the first, and then the third.
+}
+\\[1em]
+x = 360 - 330
+\\[0.5em]
+x = 30^\circ \rlap{\quad \text{(1st quadrant)}}
+\\[0.5em]
+x = 180 + 30
+\\[0.5em]
+\boxed{x = 210^\circ} \rlap{\quad \text{(3rd quadrant)}}
+$$
+$$
+\text{
+For $14.478^\circ$, since $\sin$ is positive in the 1st and 2nd quadrants, convert it to the 2nd quadrant
+}
+\\[1em]
+x = 180 - 14.478
+\\[0.5em]
+\boxed{x = 165.522^\circ} \rlap{\quad \text{(2nd quadrant)}}
+$$
+$$
+\boxed{\Large\begin{aligned}
+x &= 14.478^\circ
+\\
+x &= 165.522^\circ
+\\
+x &= 210^\circ
+\\
+x &= 330^\circ
+\end{aligned}}
+$$
+
+# Question 6
+
+Show that $\dfrac{1 + \tan \theta}{1 + \cot \theta} = \tan \theta$
+
+## Solution
+
+$$
+\frac{1 + \tan \theta}{1 + \cot \theta}
+\\[0.5em]
+\frac{1 + \frac{\sin \theta}{\cos \theta}}{1 + \frac{\cos \theta}{\sin \theta}}
+\\[0.5em]
+\frac{\frac{\cos \theta + \sin \theta}{\cos \theta}}{\frac{\sin \theta + \cos \theta}{\sin \theta}}
+\\[0.5em]
+\frac{\cancel{\cos \theta + \sin \theta}}{\cos \theta} \times \frac{\sin \theta}{\cancel{\sin \theta + \cos \theta}}
+\\[0.5em]
+\frac{\sin \theta}{\cos \theta}
+\\[1em]
+\boxed{\tan \theta}
+$$
+
+# Question 7
+
+Show the solution of the following linear inequalities graphically:
+
+1. $4y - 2x - 4 \leq 0$
+2. $2y + 4x + 4 \leq 0$
+3. $2y \geq 0$
+4. $2x \leq 0$
+
+## Solution
+
+The astute among you would notice im not doing graphs, so we skip this (also im tired so im not doing it algebraiclly either).
+
+# Question 8
+
+Prove that $\(\sqrt{\left( \frac{1 - sin \theta}{1 + sin \theta} \right)} = \sec \theta - \tan \theta\)$
+
+## Solution
