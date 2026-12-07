@@ -199,7 +199,7 @@ x = 13.803^\circ
 \boxed{x \approx 14^\circ}
 \\[1em]
 \text{
-Since $\cos$ is positive in the 1st and 4th quadrants there is another value which satisfies $\cos 3x = 0.75$ since it is in the 4th quadrant, to get it, subtract the first quadrant value from 360$^\circ$
+Since $\cos$ is positive in the 1st and 4th quadrants there is another value which satisfies $\cos 3x = 0.75$. Since it is in the 4th quadrant, to get it, subtract the first quadrant value from 360$^\circ$
 }
 \\[1em]
 3x = 360^\circ - 41.410^\circ
@@ -233,4 +233,52 @@ $$
 
 # Question 4
 
-Solve 5sin29 + 3sin9 - 3 = O for 00 9 3600.
+Solve $5 \sin ^2 \theta + 3 \sin \theta - 3 = 0$ for $0^\circ \leq \theta\ \leq 360^\circ$.
+
+## Solution
+
+$$
+\text{Substitute $x$ for $\sin \theta$}
+\\[1em]
+5 x^2 + 3x - 3 = 0
+\\[1em]
+\llap{
+\begin{array}{r@{\;}c@{\;}c}
+a &=& 5
+\\ b &=& 3
+\\ c &=& -3
+\end{array} \qquad
+}
+x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
+\\[1em]
+x = \frac{-(3) \pm \sqrt{(3)^2 - 4(5)(-3)}}{2(5)}
+\\[0.5em]
+x = \frac{-3 \pm \sqrt{9 + 60}}{10}
+\\[0.5em]
+x = \frac{-3 \pm \sqrt{69}}{10}
+\\[1em]
+\boxed{x = -1.131} \quad \text{or}\quad  \boxed{x = 0.531}
+$$
+$$
+x = \sin \theta 
+\\[1em]
+\begin{array}{c@{\quad \text{or} \quad}c}
+-1.131 = \sin \theta & 0.531 = \sin \theta
+\\
+\theta = \sin ^{-1} (-1.131) & \theta = \sin ^{-1} (0.531)
+\end{array}
+\\[1em]
+\text{$\sin ^{-1} (x)$ is undefined when $x < -1$ or $x > 1$}
+\\[1em]
+\theta = \sin ^{-1} (0.531)
+\\[0.5em]
+\boxed{\theta = 32.073 ^\circ}
+\\[1em]
+\text{
+Since $\sin$ is positive in the 1st and 2nd quadrants there is another value which satisfies $\sin \theta = 0.531$. Since it is in the 2nd quadrant, to get it, subtract the first quadrant value from 180$^\circ$
+}
+\\[1em]
+\theta = 180 - 32.073
+\\[1em]
+\boxed{\theta = 147.927^\circ}
+$$
