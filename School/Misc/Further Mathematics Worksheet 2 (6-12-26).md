@@ -126,15 +126,52 @@ $$
 \\[2em]
 \log P = h \log n + \log m
 \\[0.5em]
-\log P = 25 \times (-0.053) + 2.883
+\log P = 25 \times (-0.05315) + 2.8825
 \\[0.5em]
-\log P = -1.325 + 2.883
+\log P = -1.32875 + 2.8825
 \\[0.5em]
-\log P = 1.558
+\log P = 1.55375
 \\[0.5em]
-P = 10^{1.558}
+P = 10^{1.55375}
 \\[0.5em]
-P = 36.14
+P = 35.79
 \\[1em]
-\boxed{P \approx 36.1}
+\boxed{P \approx 35.8}
+$$
+
+# Question 3
+
+1. Copy and complete the table of values for the relation:
+
+$$
+\LARGE{y = \cos 3x; \quad (0^\circ \leq x\leq 120^\circ)}
+\\[1em]
+\begin{array}{|c||*{9}{c|}}
+\hline
+x & 0^\circ & 20^\circ & 30^\circ & 40^\circ & 60^\circ & 80^\circ & 90^\circ & 100^\circ & 120^\circ
+\\ \hline
+3x & 0^\circ & & 90^\circ & 120^\circ & 180^\circ & & & & 360^\circ
+\\ \hline
+\cos3x & 1 & \frac{1}{2} & & & -1 & & & \frac{1}{2} & 1
+\\ \hline 
+\end{array}
+$$
+2. Using a scale of 2cm to $20^\circ$ on the x-axis and 2cm to 1 unit on the y-axis draw the graph of $y = \cos 3x$.
+3. Use your graph to solve correct to the nearest degree, the equation $\cos 3x = 0.75$
+4. Draw the line of symmetry of the graph $y = \cos 3x$ and write the equation of the line.
+
+## Solution
+
+$$
+\LARGE{y = \cos 3x; \quad (0^\circ \leq x\leq 120^\circ)}
+\\[1em]
+\begin{array}{|c||*{9}{c|}}
+\hline
+x & 0^\circ & 20^\circ & 30^\circ & 40^\circ & 60^\circ & 80^\circ & 90^\circ & 100^\circ & 120^\circ
+\\ \hline
+3x & 0^\circ & & 90^\circ & 120^\circ & 180^\circ & & & & 360^\circ
+\\ \hline
+\cos3x & 1 & \frac{1}{2} & & & -1 & & & \frac{1}{2} & 1
+\\ \hline 
+\end{array}
 $$
