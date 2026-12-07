@@ -388,6 +388,20 @@ The astute among you would notice im not doing graphs, so we skip this (also im 
 
 # Question 8
 
-Prove that $\(\sqrt{\left( \frac{1 - sin \theta}{1 + sin \theta} \right)} = \sec \theta - \tan \theta\)$
+Prove that $\sqrt{\left( \dfrac{1 - \sin \theta}{1 + \sin \theta} \right)} = \sec \theta - \tan \theta$
 
 ## Solution
+
+$$
+\sqrt{ \frac{1 - \sin \theta}{1 + \sin \theta}}
+\\[0.5em]
+\sqrt{ \frac{(1 - \sin \theta)(1 - \sin \theta)}{(1 + \sin \theta)(1 - \sin \theta)}}
+\\[0.5em]
+\frac{\sqrt{(1 - \sin \theta)^2}}{\sqrt{1^2 - \sin ^2 \theta}}
+\\[0.5em]
+\frac{1 - \sin \theta}{\sqrt{\cos ^2 \theta}}
+\\[0.5em]
+\frac{1 - \sin \theta}{\cos  \theta}
+\\
+\frac{1 - \sin \theta}{\cos  \theta} - \frac{1 - \sin \theta}{\cos  \theta}
+$$
