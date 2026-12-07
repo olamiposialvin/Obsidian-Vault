@@ -199,13 +199,7 @@ x = 13.803^\circ
 \boxed{x \approx 14^\circ}
 \\[1em]
 \text{
-Since $\cos$ is positive in the 1st and 4th quadrants
-\\
-there is another value which satisfies $\cos 3x = 0.75$
-\\
-since it is in the 4th quadrant, to get it:
-\\
-subtract the first quadrant value from 360$^\circ$
+Since $\cos$ is positive in the 1st and 4th quadrants there is another value which satisfies $\cos 3x = 0.75$ since it is in the 4th quadrant, to get it, subtract the first quadrant value from 360$^\circ$
 }
 \\[1em]
 3x = 360^\circ - 41.410^\circ
@@ -223,10 +217,20 @@ $$
 \huge\textbf{Subquestion $\left< 4 \right>$}
 \\[2em]
 \text{
-The line of symmetry is a vertical line $x = k$ such that
+The line of symmetry is a vertical line $x = k$ such that:
 \\
-1. Both sides of it looks the same (Graphical)
+1. Both sides of it look the same (Graphical)
 \\
-2. $f(k - a) = f(k + a) \quad$ for all a
+2. $f(k - a) = f(k + a) \quad$ for all values of a (Algebraic)
+\\
+For $y = \cos bx$, the first line of symmetry in $x > 0$ is at $\tfrac{180}{b}$.
+\\
+Therefore, for $y = \cos 3x$, the line of symmetry is at $\tfrac{180^\circ}{3} = 60^\circ$.
 }
+\\[1em]
+\boxed{x = 60^\circ}
 $$
+
+# Question 4
+
+Solve 5sin29 + 3sin9 - 3 = O for 00 9 3600.
