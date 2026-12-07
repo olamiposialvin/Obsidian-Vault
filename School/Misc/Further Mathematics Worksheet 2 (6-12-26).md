@@ -163,15 +163,70 @@ $$
 ## Solution
 
 $$
+\huge\textbf{Subquestion $\mathbf{\left< 1 \right>}$}
+\\[2em]
 \LARGE{y = \cos 3x; \quad (0^\circ \leq x\leq 120^\circ)}
 \\[1em]
 \begin{array}{|c||*{9}{c|}}
 \hline
 x & 0^\circ & 20^\circ & 30^\circ & 40^\circ & 60^\circ & 80^\circ & 90^\circ & 100^\circ & 120^\circ
 \\ \hline
-3x & 0^\circ & & 90^\circ & 120^\circ & 180^\circ & & & & 360^\circ
+3x & 0^\circ & 60^\circ & 90^\circ & 120^\circ & 180^\circ & 240^\circ & 270^\circ & 300^\circ & 360^\circ
 \\ \hline
-\cos3x & 1 & \frac{1}{2} & & & -1 & & & \frac{1}{2} & 1
+\cos3x & 1 & \frac{1}{2} & 0 & -\frac{1}{2} & -1 & -\frac{1}{2} & 0 & \frac{1}{2} & 1
 \\ \hline 
 \end{array}
+$$
+
+no graph for subquestion 2
+so for subquestions 3 and 4 ill just do it algebraically ok
+
+$$
+\huge\textbf{Subquestion $\left< 3 \right>$}
+\\[2em]
+\cos 3x = 0.75
+\\
+\cancel{\cos ^{-1}} \left( \cancel{\cos} \left( 3x \right) \right) = \cos ^{-1} (0.75)
+\\[0.5em]
+3x = \cos ^{-1} (0.75)
+\\[0.5em]
+3x = 41.410^\circ
+\\[0.5em]
+x = \frac{41.410^\circ}{3}
+\\[0.5em]
+x = 13.803^\circ
+\\[1em]
+\boxed{x \approx 14^\circ}
+\\[1em]
+\text{
+Since $\cos$ is positive in the 1st and 4th quadrants
+\\
+there is another value which satisfies $\cos 3x = 0.75$
+\\
+since it is in the 4th quadrant, to get it:
+\\
+subtract the first quadrant value from 360$^\circ$
+}
+\\[1em]
+3x = 360^\circ - 41.410^\circ
+\\[0.5em]
+3x = 318.59^\circ
+\\[0.5em]
+x = \frac{318.59^\circ}{3}
+\\[0.5em]
+x = 106.197^\circ
+\\[1em]
+\boxed{x \approx 106^\circ}
+$$
+
+$$
+\huge\textbf{Subquestion $\left< 4 \right>$}
+\\[2em]
+\text{
+The line of symmetry is a vertical line $x = k$ such that
+\\
+1. Both sides of it looks the same (Graphical)
+\\
+2. $f(k - a) = f(k + a) \quad$ for all a
+}
 $$
