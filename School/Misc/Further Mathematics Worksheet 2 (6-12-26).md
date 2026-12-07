@@ -76,27 +76,65 @@ $$
 no graph for u bozo
 
 $$
-\textbf{Subquestion $\mathbf{\left< 2 \right>}$}
-\\[1em]
+\huge\textbf{Subquestion $\mathbf{\left< 2 \right>}$}
+\\[2em]
 \begin{array}{cc}
 x_1 = 20 & x_2 = 40
 \\
 y_1 = 1.819 & y_2 = 0.756
 \end{array}
 \\[2em]
-\log (n) = \frac{0.765 - 1.819}{40 - 20}
+\log (n) = \frac{0.756 - 1.819}{40 - 20}
 \\[0.5em]
-\log (n) = \frac{-1.054}{20}
+\log (n) = \frac{-1.063}{20}
 \\[0.5em]
-\log (n) = -0.0527
+\log (n) = -0.05315
 \\[0.5em]
-n = 10^{-0.0527}
+n = 10^{-0.05315}
 \\
-n = 0.886
+n = 0.885
 \\[1em]
 \boxed{n \approx 0.9}
 $$
 
 $$
-\textbf{Subquestion $\mathbf{\left< 1 \right>}$}
+\huge\textbf{Subquestion $\mathbf{\left< 1 \right>}$}
+\\[2em]
+\log P = h \log n + \log m
+\\[0.5em]
+1.288 = 30 \times (-0.05315) + \log m
+\\[0.5em]
+1.288 = -1.5945 + \log m
+\\[0.5em]
+\log m = 1.288 + 1.5945
+\\[0.5em]
+\log m = 2.8825
+\\[0.5em]
+m = 10^{2.8825}
+\\[0.5em]
+m = 763.0
+\\[1em]
+\boxed{m \approx 760}
+$$
+
+$$
+\large\boxed{P = 760 \times 0.885^h}
+$$
+
+$$
+\huge\textbf{Subquestion $\mathbf{\left< 3 \right>}$}
+\\[2em]
+\log P = h \log n + \log m
+\\[0.5em]
+\log P = 25 \times (-0.053) + 2.883
+\\[0.5em]
+\log P = -1.325 + 2.883
+\\[0.5em]
+\log P = 1.558
+\\[0.5em]
+P = 10^{1.558}
+\\[0.5em]
+P = 36.14
+\\[1em]
+\boxed{P \approx 36.1}
 $$
