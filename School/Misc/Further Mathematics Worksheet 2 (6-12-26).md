@@ -182,7 +182,7 @@ no graph for subquestion 2
 so for subquestions 3 and 4 ill just do it algebraically ok
 
 $$
-\huge\textbf{Subquestion $\left< 3 \right>$}
+\huge\textbf{Subquestion $\mathbf{\left< 3 \right>}$}
 \\[2em]
 \cos 3x = 0.75
 \\
@@ -214,7 +214,7 @@ x = 106.197^\circ
 $$
 
 $$
-\huge\textbf{Subquestion $\left< 4 \right>$}
+\huge\textbf{Subquestion $\mathbf{\left< 4 \right>}$}
 \\[2em]
 \text{
 The line of symmetry is a vertical line $x = k$ such that:
@@ -395,13 +395,90 @@ Prove that $\sqrt{\left( \dfrac{1 - \sin \theta}{1 + \sin \theta} \right)} = \se
 $$
 \sqrt{ \frac{1 - \sin \theta}{1 + \sin \theta}}
 \\[0.5em]
-\sqrt{ \frac{(1 - \sin \theta)(1 - \sin \theta)}{(1 + \sin \theta)(1 - \sin \theta)}}
+\sqrt{ \frac{(1 - \sin \theta)(1 + \sin \theta)}{(1 + \sin \theta)(1 + \sin \theta)}}
 \\[0.5em]
-\frac{\sqrt{(1 - \sin \theta)^2}}{\sqrt{1^2 - \sin ^2 \theta}}
+\sqrt{ \frac{1 - \sin ^2 \theta}{(1 + \sin \theta)^2}}
 \\[0.5em]
-\frac{1 - \sin \theta}{\sqrt{\cos ^2 \theta}}
+\frac{\sqrt{\cos ^2 \theta}}{\sqrt{(1 + \sin \theta)^2}}
 \\[0.5em]
-\frac{1 - \sin \theta}{\cos  \theta}
+\frac{\cos \theta}{1 + \sin \theta}
+\\[0.5em]
+\frac{(\cos \theta)(1 - \sin \theta)}{(1 + \sin \theta)(1 - \sin \theta)}
+\\[0.5em]
+\frac{(\cos \theta)(1 - \sin \theta)}{1 - \sin ^2 \theta}
+\\[0.5em]
+\frac{(\cos \theta)(1 - \sin \theta)}{\cos ^2 \theta}
+\\[0.5em]
+\frac{1 - \sin \theta}{\cos \theta}
+\\[0.5em]
+\frac{1}{\cos \theta} - \frac{\sin \theta}{\cos \theta}
+\\[1em]
+\boxed{\sec \theta - \tan \theta}
+$$
+
+# Question 9
+
+Find the equation of the line:
+
+1. That is parallel to $20x + 10y = 5$ and passes through $(20, 10)$.
+2. Whose perpendicular distance from the origin is length $15 \, \mathrm{units}$ and at $150^\circ$ from the positive x-axis.
+## Solution
+
+$$
+\huge\textbf{Subquestion $\mathbf{\left< 1 \right>}$}
+\\[2em]
+\LARGE\underline{\text{Data}}
 \\
-\frac{1 - \sin \theta}{\cos  \theta} - \frac{1 - \sin \theta}{\cos  \theta}
+\begin{aligned}
+L &: y = mx + c
+\\
+L_1 &: 20x + 10y = 5
+\\
+P_1 &: (20, 10)
+\end{aligned}
+\\[1em]
+\text{
+$L$ and $L_1$ are parallel ($m = m_1$)
+\\
+$L$ passes through $(20, 10)$
+}
+\\[2em]
+L_1 : 20x + 10y = 5
+\\[0.5em]
+10y = 5 - 20x
+\\[0.5em]
+y = \frac{5}{10} - \frac{20}{10}x
+\\[0.5em]
+y = \frac{1}{2} - 2x
+\\[1em]
+m_1 = -2
+\\[0.5em]
+\text{Since $m = m_1$}
+\\[0.5em]
+\boxed{m = -2}
+\\[2em]
+y = mx + c
+\\[0.5em]
+10 = -2(20) + c
+\\[0.5em]
+10 = -40 + c
+\\[0.5em]
+10 + 40 = c
+\\[1em]
+\boxed{c = 5-}
+\\[2em]
+\large{\therefore \boxed{y = -2x + 50}}
+$$
+$$
+\huge\textbf{Subquestion $\mathbf{\left< 2 \right>}$}
+\\[2em]
+Q = y \sin \alpha + x \cos \alpha
+\\[0.5em]
+15 = y \sin 150 + x \cos 150
+\\[0.5em]
+15 = \frac{1}{2} y - \frac{\sqrt{3}}{2} x 
+\\[0.5em]
+30 = y - x\sqrt{3}
+\\[1em]
+\large\boxed{y = 30 + x\sqrt{3}}
 $$
